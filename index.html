@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Запись на экскурсию по ИКИТ СФУ">
+        <title>Экскурсия в ИКИТ СФУ</title>
+    </head>
+    
+
+    <body>
+        <header>
+            <h1>Экскурсия в ИКИТ СФУ</h1>
+            <nav>
+                <a href="#program">Программа</a>
+                <a href="#lab">Лаборатория</a>
+                <a href="#signup">Запись</a>
+            </nav>
+        </header>
+
+        <main>
+            <article>
+                <h2>Познакомьтесь с ИКИТ </h2>
+                <p>Экскурсия для школьников и студентов, которые хотят узнать больше
+                    об учёбе, проектах и лабораториях института.
+                </p>
+                <p><b>Дата:</b> 18 октября, 15:00</p>
+                <p><b>Место встречи:</b> холл ИКИТ СФУ</p>
+                <h2>Что покажем</h2>
+                <ul>
+                    <li>Учебные аудитории и компьютерные классы</li>
+                    <li>Студенческие проекты</li>
+                    <li>Лабораторию разработки</li>
+                </ul>
+            </article>
+
+            <section id="program">
+                <h2>Программа экскурсии</h2>
+                <ol>
+                    <li>Встреча участников</li>
+                    <li>Рассказ об ИКИТ и направлениях подготовки</li>
+                    <li>Посещение лаборатории</li>
+                    <li>Ответы на вопросы</li>
+                </ol>
+            </section>
+
+            <section id="lab">
+                <h2>Институт космических и информационных технологий</h2>
+                <img src="https://avatars.mds.yandex.net/get-altay/15395175/2a0000019824262b6ae72b3077add299744f/orig?clckid=ddc6221f"
+                alt="Здание Института космических и информационных технологий СФУ"
+                width="600" height="400">
+                <p>Здесь студенты создают учебные проекты, изучают программирование и 
+                    готовятся к командной работе.
+                </p>
+            </section>
+
+            <aside>
+                <h2>Важно</h2>
+                <p>Студентам нужно взять с собой студенческий билет.</p>
+            </aside>
+            
+           
+            <section id="signup">
+                <h2>Запись на экскурсию</h2>
+                <form action="#" method="post">
+                    <p>
+                        <label for="fio">ФИО</label><br>
+                        <input type="text" id="fio" name="fio" placeholder="Иванов Иван Иванович">
+                    </p>
+                    <p>
+                        <label for="email">Email</label><br>
+                        <input type="email" id="email" name="email" placeholder="mail@example.com" >
+                    </p>
+                    <p>
+                        <label for="course">Курс</label><br>
+                        <select id="course" name="course">
+                            <option value="school">Школьник</option>
+                            <option value="1">1 курс</option>
+                            <option value="2">2 курс</option>
+                            <option value="3">3 курс</option>
+                            <option value="4">4 курс</option>
+                        </select>
+                    </p>
+
+                    <fieldset>
+                        <legend>Формат участия</legend>
+                        <label><input type="radio" name="format" value="offline" checked> Очно</label>
+                        <label><input type="radio" name="format" value="online"> Онлайн</label>
+                    </fieldset>
+
+                    <p>
+                        <label for="question">Вопрос организаторам</label><br>
+                        <textarea id="question" name="question" rows="5" cols="40"></textarea>
+                    </p>
+
+                    <p>
+                        <label>
+                            <input type="checkbox" name="consent" value="yes" required>
+                            Согласен на обработку данных для записи на экскурсию
+                        </label>
+                    </p>
+
+                    <p>
+                        <button type="submit">Записаться</button>
+                        <button type="reset">Очистить форму</button>
+                    </p>
+
+                </form>
+            </section>
+
+        </main>
+
+         <footer>
+            <p>Вопросы: <a href="mailto:tour@example.com">tour@example.com</a></p>
+        </footer>
+
+    </body>    
+</html>
